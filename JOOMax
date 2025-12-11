@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOO MIX - منيو رقمي</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .section-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease-out;
+    }
+    .section-content.active {
+      max-height: 2000px;
+    }
+    .rotate-180 {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+
+  <!-- Header -->
+  <div class="bg-gradient-to-r from-amber-600 to-amber-700 text-white p-6 shadow-2xl sticky top-0 z-50">
+    <div class="max-w-4xl mx-auto">
+      <div class="flex items-center justify-center mb-4 relative">
+        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-lg text-4xl">
+          🌯
+        </div>
+        <!-- Facebook Icon -->
+        <a href="https://www.facebook.com/share/1C4G4XrzNa/" target="_blank" class="absolute left-0 bg-blue-600 hover:bg-blue-700 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all hover:scale-110" style="top: 50%; transform: translateY(-50%);">
+          <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+      </div>
+      <h1 class="text-4xl font-bold text-center mb-2">JOO MIX</h1>
+      <p class="text-center text-amber-100 text-lg">SHAWARMA & WAFFLE</p>
+      
+      <!-- Contact Info -->
+      <div class="mt-4 flex flex-wrap justify-center gap-3 text-sm">
+        <a href="tel:01106177440" class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full hover:bg-white/30 transition">
+          📞 01106177440
+        </a>
+        <a href="tel:01106177404" class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full hover:bg-white/30 transition">
+          📞 01106177404
+        </a>
+        <a href="tel:01008846536" class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full hover:bg-white/30 transition">
+          📞 01008846536
+        </a>
+        <a href="tel:01515454871" class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full hover:bg-white/30 transition">
+          📞 01515454871
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu Content -->
+  <div class="max-w-4xl mx-auto p-4 pb-28">
+    
+    <!-- قسم الشاورما -->
+    <div class="mb-4">
+      <button onclick="toggleSection('shawarma')" class="w-full bg-gradient-to-r from-amber-600 to-amber-700 text-white p-4 rounded-xl shadow-lg flex items-center justify-between hover:from-amber-700 hover:to-amber-800 transition-all">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🌯</span>
+          <span class="text-xl font-bold">قسم الشاورما</span>
+        </div>
+        <span class="text-2xl transition-transform duration-300" id="icon-shawarma">▼</span>
+      </button>
+      <div id="shawarma" class="section-content active bg-slate-800/50 backdrop-blur-sm rounded-b-xl p-4 mt-1 shadow-xl border border-amber-600/20">
+        <div class="space-y-2">
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">شاورما فراخ سوري</div>
+            <div class="text-amber-400 font-bold text-lg">70 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">شاورما فراخ بطاطس</div>
+            <div class="text-amber-400 font-bold text-lg">75 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div>
+              <div class="font-medium">جوو مكس</div>
+              <div class="text-sm text-amber-300/70 mt-1">(شاورما فراخ + موزريلا + زيتون + بطاطس)</div>
+            </div>
+            <div class="text-amber-400 font-bold text-lg">75 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">اضافة موزريلا</div>
+            <div class="text-amber-400 font-bold text-lg">10 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">سندوتشات بطاطس سوري</div>
+            <div class="text-amber-400 font-bold text-lg">30 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">بانيه سوري</div>
+            <div class="text-amber-400 font-bold text-lg">35 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">استربس سوري</div>
+            <div class="text-amber-400 font-bold text-lg">50 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">برجر سوري</div>
+            <div class="text-amber-400 font-bold text-lg">40 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">رومي سوري</div>
+            <div class="text-amber-400 font-bold text-lg">35 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">مكس جبن سوري</div>
+            <div class="text-amber-400 font-bold text-lg">35 ج</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- قسم كريب فراخ -->
+    <div class="mb-4">
+      <button onclick="toggleSection('crepeChicken')" class="w-full bg-gradient-to-r from-amber-600 to-amber-700 text-white p-4 rounded-xl shadow-lg flex items-center justify-between hover:from-amber-700 hover:to-amber-800 transition-all">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🌮</span>
+          <span class="text-xl font-bold">قسم كريب فراخ</span>
+        </div>
+        <span class="text-2xl transition-transform duration-300" id="icon-crepeChicken">▼</span>
+      </button>
+      <div id="crepeChicken" class="section-content bg-slate-800/50 backdrop-blur-sm rounded-b-xl p-4 mt-1 shadow-xl border border-amber-600/20">
+        <div class="space-y-3">
+          <div class="grid grid-cols-4 gap-2 text-amber-400 font-bold text-center text-sm pb-2 border-b border-amber-600/30">
+            <div></div>
+            <div>صغير</div>
+            <div>وسط</div>
+            <div>كبير</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">بانيه</div>
+            <div class="text-center text-amber-400 font-bold">30 ج</div>
+            <div class="text-center text-amber-400 font-bold">50 ج</div>
+            <div class="text-center text-amber-400 font-bold">80 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">استربس</div>
+            <div class="text-center text-amber-400 font-bold">60 ج</div>
+            <div class="text-center text-amber-400 font-bold">80 ج</div>
+            <div class="text-center text-amber-400 font-bold">100 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">شيش طاووق</div>
+            <div class="text-center text-amber-400 font-bold">60 ج</div>
+            <div class="text-center text-amber-400 font-bold">80 ج</div>
+            <div class="text-center text-amber-400 font-bold">110 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">كوردن بلو</div>
+            <div class="text-center text-amber-400 font-bold">60 ج</div>
+            <div class="text-center text-amber-400 font-bold">80 ج</div>
+            <div class="text-center text-amber-400 font-bold">100 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">شاورما فراخ</div>
+            <div class="text-center text-amber-400 font-bold">70 ج</div>
+            <div class="text-center text-amber-400 font-bold">85 ج</div>
+            <div class="text-center text-amber-400 font-bold">115 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">فاهيتا فراخ</div>
+            <div class="text-center text-amber-400 font-bold">75 ج</div>
+            <div class="text-center text-amber-400 font-bold">90 ج</div>
+            <div class="text-center text-amber-400 font-bold">115 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">زنجر</div>
+            <div class="text-center text-amber-400 font-bold">70 ج</div>
+            <div class="text-center text-amber-400 font-bold">90 ج</div>
+            <div class="text-center text-amber-400 font-bold">115 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">سوبر كرانش</div>
+            <div class="text-center text-amber-400 font-bold">70 ج</div>
+            <div class="text-center text-amber-400 font-bold">85 ج</div>
+            <div class="text-center text-amber-400 font-bold">115 ج</div>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-white items-center bg-slate-700/30 rounded-lg p-3 text-sm">
+            <div class="text-right font-medium">ميكس فراخ</div>
+            <div class="text-center text-amber-400 font-bold">80 ج</div>
+            <div class="text-center text-amber-400 font-bold">100 ج</div>
+            <div class="text-center text-amber-400 font-bold">120 ج</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- قسم كريب لحوم -->
+    <div class="mb-4">
+      <button onclick="toggleSection('crepeMeat')" class="w-full bg-gradient-to-r from-amber-600 to-amber-700 text-white p-4 rounded-xl shadow-lg flex items-center justify-between hover:from-amber-700 hover:to-amber-800 transition-all">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🥙</span>
+          <span class="text-xl font-bold">قسم كريب لحوم</span>
+        </div>
+        <span class="text-2xl transition-transform duration-300" id="icon-crepeMeat">▼</span>
+      </button>
+      <div id="crepeMeat" class="section-content bg-slate-800/50 backdrop-blur-sm rounded-b-xl p-4 mt-1 shadow-xl border border-amber-600/20">
+        <div class="space-y-2">
+          <div class="bg-slate-700/30 rounded-lg p-3 text-white">
+            <div class="font-medium mb-2">برجر</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">صغير</div><div class="text-amber-400 font-bold">40 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">وسط</div><div class="text-amber-400 font-bold">60 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">كبير</div><div class="text-amber-400 font-bold">80 ج</div></div>
+            </div>
+          </div>
+          <div class="bg-slate-700/30 rounded-lg p-3 text-white">
+            <div class="font-medium mb-2">هوت دوج</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">صغير</div><div class="text-amber-400 font-bold">50 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">وسط</div><div class="text-amber-400 font-bold">60 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">كبير</div><div class="text-amber-400 font-bold">80 ج</div></div>
+            </div>
+          </div>
+          <div class="bg-slate-700/30 rounded-lg p-3 text-white">
+            <div class="font-medium mb-2">كفتة</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">صغير</div><div class="text-amber-400 font-bold">40 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">وسط</div><div class="text-amber-400 font-bold">60 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">كبير</div><div class="text-amber-400 font-bold">80 ج</div></div>
+            </div>
+          </div>
+          <div class="bg-slate-700/30 rounded-lg p-3 text-white">
+            <div class="font-medium mb-2">سوسيس</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">صغير</div><div class="text-amber-400 font-bold">50 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">وسط</div><div class="text-amber-400 font-bold">65 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">كبير</div><div class="text-amber-400 font-bold">85 ج</div></div>
+            </div>
+          </div>
+          <div class="bg-slate-700/30 rounded-lg p-3 text-white">
+            <div class="font-medium mb-2">ميكس لحوم</div>
+            <div class="grid grid-cols-3 gap-2 text-sm">
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">صغير</div><div class="text-amber-400 font-bold">80 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">وسط</div><div class="text-amber-400 font-bold">100 ج</div></div>
+              <div class="text-center"><div class="text-amber-300 text-xs mb-1">كبير</div><div class="text-amber-400 font-bold">120 ج</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- الشامي -->
+    <div class="mb-4">
+      <button onclick="toggleSection('shami')" class="w-full bg-gradient-to-r from-amber-600 to-amber-700 text-white p-4 rounded-xl shadow-lg flex items-center justify-between hover:from-amber-700 hover:to-amber-800 transition-all">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🥙</span>
+          <span class="text-xl font-bold">الشامي</span>
+        </div>
+        <span class="text-2xl transition-transform duration-300" id="icon-shami">▼</span>
+      </button>
+      <div id="shami" class="section-content bg-slate-800/50 backdrop-blur-sm rounded-b-xl p-4 mt-1 shadow-xl border border-amber-600/20">
+        <div class="space-y-2">
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">بطاطس</div>
+            <div class="text-amber-400 font-bold text-lg">10 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">بطاطس مكس جبن</div>
+            <div class="text-amber-400 font-bold text-lg">20 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">رومي قرن</div>
+            <div class="text-amber-400 font-bold text-lg">20 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">بطاطس بانيه</div>
+            <div class="text-amber-400 font-bold text-lg">20 ج</div>
+          </div>
+          <div class="flex justify-between items-start bg-slate-700/30 rounded-lg p-3 hover:bg-slate-700/50 transition text-white">
+            <div class="font-medium">بطاطس برجر</div>
+            <div class="text-amber-400 font-bold text-lg">25 ج</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="fixed bottom-0 left-0 right-0 bg-gradient-to-r from-amber-600 to-amber-700 text-white text-center py-4 shadow-2xl">
+    <div class="flex items-center justify-center gap-2">
+      <span class="text-2xl">🚚</span>
+      <p class="font-bold text-lg">توصيل متاح لجميع المناطق</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      const icon = document.getElementById('icon-' + sectionId);
+      
+      // Close all other sections
+      document.querySelectorAll('.section-content').forEach(s => {
+        if (s.id !== sectionId) {
+          s.classList.remove('active');
+        }
+      });
+      
+      // Reset all icons
+      document.querySelectorAll('[id^="icon-"]').forEach(i => {
+        if (i.id !== 'icon-' + sectionId) {
+          i.classList.remove('rotate-180');
+        }
+      });
+      
+      // Toggle current section
+      section.classList.toggle('active');
+      icon.classList.toggle('rotate-180');
+    }
+  </script>
+
+</body>
+</html>
